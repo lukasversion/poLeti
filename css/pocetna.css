@@ -8,7 +8,6 @@ body, html {
     padding: 0;
     background-color: #d8d8d8;
     overflow-x: hidden;
-    overscroll-behavior: none;
 }
 
 .no-select {
