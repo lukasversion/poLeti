@@ -1,0 +1,372 @@
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    background-color: #d8d8d8;
+    overflow-x: hidden;
+}
+
+.no-select {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+body {
+    font-family: "Lexend", sans-serif;
+    color: #012A4A;
+}
+
+.header {
+    background-color: #ffffff;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    height: 36px;
+    display: block;
+}
+
+.kompanija {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kompanijaIme {
+    color: #012A4A;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #012A4A;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+nav a:hover,
+nav a.aktivni-link {
+    color: #004a83;
+}
+
+.hamburger-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #012A4A;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+.glavni-deo {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 40px 20px 20px 20px;
+}
+
+.zaglavlje-stranice {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.zaglavlje-stranice h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.5rem;
+}
+
+.zaglavlje-stranice p {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.kategorija-sekcija {
+    margin-bottom: 52px;
+}
+
+.naslov-red {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.naslov-red h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.linija {
+    flex: 1;
+}
+
+.linija hr {
+    margin: 0;
+    border: none;
+    border-top: 2px solid #012A4A;
+    width: 100%;
+}
+
+.kartice-mreza {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.kartica {
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    flex: 1 1 320px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 14px rgba(1, 42, 74, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.kartica:hover {
+    transform: translateY(-4px);
+}
+
+.kartica img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.kartica-sadrzaj {
+    padding: 18px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.kartica-sadrzaj h3 {
+    margin: 2px 0;
+    font-size: 1.25rem;
+}
+
+.kartica-sadrzaj p {
+    margin: 0 0 10px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #355269;
+}
+
+.kartica-dno {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.cena {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #012A4A;
+}
+
+.rezervisi-btn {
+    font-family: "Lexend", sans-serif;
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background-color: #012A4A;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.rezervisi-btn:hover {
+    background-color: #004a83;
+}
+
+.footer {
+    background-color: #012A4A;
+    color: #ffffff;
+    padding: 52px 24px 20px 24px;
+    margin-top: 48px;
+}
+
+.footer-sadrzaj {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.footer-levo h2 {
+    margin: 0 0 16px 0;
+    font-size: 2rem;
+}
+
+.mreze {
+    display: flex;
+    gap: 18px;
+}
+
+.mreze a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.mreze a:hover {
+    color: #a9d6e5;
+    transform: translateY(-2px);
+}
+
+.footer-desno {
+    width: 100%;
+    max-width: 440px;
+}
+
+.footer-desno h3 {
+    margin: 0 0 14px 0;
+    font-size: 1.3rem;
+}
+
+.kontakt-forma {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kontakt-forma input,
+.kontakt-forma textarea {
+    font-family: "Lexend", sans-serif;
+    padding: 12px 14px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #012A4A;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.kontakt-forma textarea {
+    resize: none;
+}
+
+.kontakt-forma input:focus,
+.kontakt-forma textarea:focus {
+    border-color: #a9d6e5;
+}
+
+.kontakt-forma button {
+    font-family: "Lexend", sans-serif;
+    width: fit-content;
+    padding: 12px 26px;
+    background-color: #004a83;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.kontakt-forma button:hover {
+    background-color: #0169b8;
+}
+
+#porukaGreska {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #a9d6e5;
+}
+
+.copyright {
+    max-width: 1100px;
+    text-align: center;
+    margin: 40px auto 0 auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+    color: #d8d8d8;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    .hamburger-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 10px;
+        border-top: 1px solid #d8d8d8;
+    }
+
+    .zaglavlje-stranice h1 {
+        font-size: 2rem;
+    }
+
+    .naslov-red h1 {
+        font-size: 1.75rem;
+    }
+
+    .kartica {
+        flex: 1 1 100%;
+    }
+
+    .footer-sadrzaj {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .footer-desno {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .kartica-dno {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .rezervisi-btn {
+        text-align: center;
+    }
+
+    .kontakt-forma button {
+        width: 100%;
+    }
+}

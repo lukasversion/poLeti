@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>poLeti - Rezervacija</title>
+    <link rel="icon" type="image/png" href="./img/navLogo.png">
+    <link rel="stylesheet" href="./css/rezervacija.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="kompanija">
+                <img class="no-select" src="./img/navLogo.png" alt="logo" id="logo">
+                <span class="kompanijaIme no-select">poLeti</span>
+            </div>
+            <h3></h3>
+            <button class="hamburger-btn no-select" id="hamburgerBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="no-select" id="navMeni">
+                <a href="./index.html">Pocetna</a>
+                <a href="./destinacije.html">Destinacije</a>
+                <a href="./rezervacija.html" class="aktivni-link">Rezervacija</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="glavni-deo">
+        <section class="zaglavlje-stranice">
+            <h1>Rezervacija putovanja</h1>
+            <p>Popunite podatke i pošaljite rezervaciju.</p>
+        </section>
+
+        <section class="rezervacija-okvir">
+            <form class="rezervacija-forma" id="rezervacijaForma">
+                <label for="ponudaSelect">Izaberite ponudu</label>
+                <select id="ponudaSelect">
+                    <option value="Dubrovnik">Dubrovnik (5 noći) - od 420 €</option>
+                    <option value="Rim">Rim (3 noći) - od 310 €</option>
+                    <option value="Barselona">Barselona (4 noći) - od 390 €</option>
+                    <option value="KipSlobode€">Kip slobode - 65 € / osoba</option>
+                    <option value="Koloseum">Koloseum - 48 € / osoba</option>
+                    <option value="AjfelovToranj">Ajfelov toranj - 55 € / osoba</option>
+                    <option value="HotelPanorama">Hotel Panorama 4★ - 110 € / noć</option>
+                    <option value="HiltonHotel">Hilton Hotel 5★ - 95 € / noć</option>
+                    <option value="SpaParadise">Spa Paradise 5★ - 165 € / noć</option>
+                </select>
+
+                <label for="rezIme">Ime i prezime</label>
+                <input type="text" id="rezIme" placeholder="Ime i prezime" required>
+
+                <label for="rezEmail">Email adresa</label>
+                <input type="email" id="rezEmail" placeholder="Email adresa" required>
+
+                <label for="rezDatum">Datum polaska</label>
+                <input type="date" id="rezDatum" required>
+
+                <label for="rezOsobe">Broj osoba</label>
+                <input type="number" id="rezOsobe" min="1" max="10" value="2" required>
+
+                <label for="rezNapomena">Napomena</label>
+                <textarea id="rezNapomena" rows="3" placeholder="Posebni zahtevi..."></textarea>
+
+                <button type="submit">Pošalji rezervaciju</button>
+                <p id="rezPoruka"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer id="kontakt" class="footer">
+        <div class="footer-sadrzaj">
+            <div class="footer-levo">
+                <h2 class="no-select">poLeti</h2>
+                <div class="mreze">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-desno">
+                <h3>Kontaktirajte nas</h3>
+                <form class="kontakt-forma" id="kontaktForma" novalidate>
+                    <input type="text" id="imeInput" placeholder="Ime i prezime" required>
+                    <input type="email" id="emailInput" placeholder="Email adresa" required>
+                    <textarea id="porukaInput" rows="4" placeholder="Vaša poruka..." required></textarea>
+                    <button type="submit">Pošalji</button>
+                    <p id="porukaGreska"></p>
+                </form>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 poLeti. Sva prava zadržana.</p>
+    </footer>
+
+    <script src="./js/rezervacija.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>poLeti - Destinacije i ponude</title>
+    <link rel="icon" type="image/png" href="./img/navLogo.png">
+    <link rel="stylesheet" href="./css/destinacije.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="kompanija">
+                <img class="no-select" src="./img/navLogo.png" alt="logo" id="logo">
+                <span class="kompanijaIme no-select">poLeti</span>
+            </div>
+            <h3></h3>
+            <button class="hamburger-btn no-select" id="hamburgerBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="no-select" id="navMeni">
+                <a href="./index.html">Pocetna</a>
+                <a href="./destinacije.html" class="aktivni-link">Destinacije</a>
+                <a href="./rezervacija.html">Rezervacija</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="glavni-deo">
+        <section class="zaglavlje-stranice">
+            <h1>Istražite ponudu</h1>
+            <p>Izaberite destinaciju, znamenitost ili hotel.</p>
+        </section>
+
+        <section class="kategorija-sekcija" id="sekcijaDestinacije">
+            <div class="naslov-red">
+                <h1>Popularne destinacije</h1>
+                <div class="linija">
+                    <hr>
+                </div>
+            </div>
+
+            <div class="kartice-mreza">
+                <div class="kartica">
+                    <img src="./img/dubrovnik.png" alt="Dubrovnik">
+                    <div class="kartica-sadrzaj">
+                        <h3>Dubrovnik, Hrvatska</h3>
+                        <p>Šetnja starim zidinama, more i 5 noćenja sa doručkom.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">od 420 €</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=Dubrovnik">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/rim.jpg" alt="Rim">
+                    <div class="kartica-sadrzaj">
+                        <h3>Rim, Italija</h3>
+                        <p>City break vikend paket, avio karta i centralni smeštaj.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">od 310 €</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=Rim">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/barselona.jpg" alt="Barselona">
+                    <div class="kartica-sadrzaj">
+                        <h3>Barselona, Španija</h3>
+                        <p>Mediteranska obala, Gaudijeva arhitektura i 4 noćenja.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">od 390 €</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=Barselona">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="kategorija-sekcija" id="sekcijaZnamenitosti">
+            <div class="naslov-red">
+                <h1>Znamenitosti</h1>
+                <div class="linija">
+                    <hr>
+                </div>
+            </div>
+
+            <div class="kartice-mreza">
+                <div class="kartica">
+                    <img src="./img/kipSlobode.jpg" alt="Kip slobode">
+                    <div class="kartica-sadrzaj">
+                        <h3>Kip slobode, Njujork</h3>
+                        <p>Organizovan obilazak trajektom uz vodiča i ulaznicu.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">65 € / osoba</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=KipSlobode">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/koloseum.jpg" alt="Koloseum">
+                    <div class="kartica-sadrzaj">
+                        <h3>Koloseum, Rim</h3>
+                        <p>Karta za obilazak Koloseuma u Rimu.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">48 € / osoba</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=Koloseum">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/ajfelov.jpg" alt="Ajfelov toranj">
+                    <div class="kartica-sadrzaj">
+                        <h3>Ajfelov toranj, Pariz</h3>
+                        <p>Puna ulaznica za Ajfelov toranj, uključujući i vidikovac na vrhu.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">55 € / osoba</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=AjfelovToranj">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="kategorija-sekcija" id="sekcijaHoteli">
+            <div class="naslov-red">
+                <h1>Hoteli</h1>
+                <div class="linija">
+                    <hr>
+                </div>
+            </div>
+
+            <div class="kartice-mreza">
+                <div class="kartica">
+                    <img src="./img/hotel.jpg" alt="Hotel Panorama">
+                    <div class="kartica-sadrzaj">
+                        <h3>Hotel Panorama 4★</h3>
+                        <p>Pogled na more, bazen i uključen doručak za 2 osobe.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">110 € / noć</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=HotelPanorama">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/hotel-city.jpg" alt="City Center Suites">
+                    <div class="kartica-sadrzaj">
+                        <h3>Hilton Hotel 5★</h3>
+                        <p>U samom centru grada, blizu metroa i glavnih ulica.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">95 € / noć</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=HiltonHotel">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kartica">
+                    <img src="./img/hotel-spa.jpg" alt="Blue Bay Resort">
+                    <div class="kartica-sadrzaj">
+                        <h3>Spa Paradise 5★</h3>
+                        <p>Spa centar, privatna plaža i relaksirajuće usluge.</p>
+                        <div class="kartica-dno">
+                            <span class="cena">165 € / noć</span>
+                            <a class="rezervisi-btn" href="./rezervacija.html?ponuda=SpaParadise">Rezerviši</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="kontakt" class="footer">
+        <div class="footer-sadrzaj">
+            <div class="footer-levo">
+                <h2 class="no-select">poLeti</h2>
+                <div class="mreze">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-desno">
+                <h3>Kontaktirajte nas</h3>
+                <form class="kontakt-forma" id="kontaktForma">
+                    <input type="text" id="imeInput" placeholder="Ime i prezime" required>
+                    <input type="email" id="emailInput" placeholder="Email adresa" required>
+                    <textarea id="porukaInput" rows="4" placeholder="Vaša poruka..." required></textarea>
+                    <button type="submit">Pošalji</button>
+                    <p id="porukaGreska"></p>
+                </form>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 poLeti. Sva prava zadržana.</p>
+    </footer>
+
+    <script src="./js/destinacije.js"></script>
+</body>
+
+</html>

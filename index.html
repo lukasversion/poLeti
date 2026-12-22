@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>poLeti</title>
+    <link rel="icon" type="image/png" href="./img/navLogo.png">
+    <link rel="stylesheet" href="./css/pocetna.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="kompanija">
+                <img class="no-select" src="./img/navLogo.png" alt="logo" id="logo">
+                <span class="kompanijaIme no-select">poLeti</span>
+            </div>
+            <h3></h3>
+            <button class="hamburger-btn no-select" id="hamburgerBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav class="no-select" id="navMeni">
+                <a href="./index.html" class="aktivni-link">Pocetna</a>
+                <a href="./destinacije.html">Destinacije</a>
+                <a href="./rezervacija.html">Rezervacija</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="uvod">
+            <div class="uvod-tekst">
+                <h1>Isplanirajte put u samo par klikova</h1>
+                <h3>Pronadjite popularne destinacije, znamenitosti, hotele...</h3>
+                <a class="no-select" href="./destinacije.html">Hajmo na put!</a>
+            </div>
+            <img class="globus no-select" src="./img/globus.png" alt="globus">
+        </div>
+    </section>
+
+    <section class="onama">
+        <div class="naslov-red">
+            <h1>Ko smo mi?</h1>
+            <div class="linija">
+                <hr>
+            </div>
+        </div>
+        <p>Naš cilj jeste pružanje zabavnih, prijatnih i pristupačnih destinacija za dobar odmor. Uz nas ćete pronaći
+            inspiraciju za putovanje, lep provod i sigurno ćete imati nezaboravno iskustvo.
+            Uspomene su blaženstvo, izaberite da ih stvarate na najbolji način. Za Vas uvek, poLeti.</p>
+    </section>
+
+    <section class="servisi">
+        <div class="naslov-red">
+            <h1>Servisi koje nudimo</h1>
+            <div class="linija">
+                <hr>
+            </div>
+        </div>
+
+        <div class="carousel">
+            <div class="carousel-traka" id="traka">
+                <a class="slajd" id="slajd0" href="./destinacije.html#sekcijaDestinacije">
+                    <img src="./img/dubrovnik.png" alt="Popularne destinacije">
+                    <div class="slajd-naslov">Popularne destinacije</div>
+                </a>
+
+                <a class="slajd" id="slajd1" href="./destinacije.html#sekcijaZnamenitosti">
+                    <img src="./img/kipSlobode.jpg" alt="Znamenitosti">
+                    <div class="slajd-naslov">Znamenitosti</div>
+                </a>
+
+                <a class="slajd" id="slajd2" href="./destinacije.html#sekcijaHoteli">
+                    <img src="./img/hotel.jpg" alt="Hoteli">
+                    <div class="slajd-naslov">Hoteli</div>
+                </a>
+            </div>
+
+            <button class="strelica levo no-select" id="strelicaLevo">&#10094;</button>
+            <button class="strelica desno no-select" id="strelicaDesno">&#10095;</button>
+
+            <div class="tackice">
+                <span class="tackica aktivna" id="tacka0"></span>
+                <span class="tackica" id="tacka1"></span>
+                <span class="tackica" id="tacka2"></span>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="footer">
+        <div class="footer-sadrzaj">
+            <div class="footer-levo">
+                <h2 class="no-select">poLeti</h2>
+                <div class="mreze">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-desno">
+                <h3>Kontaktirajte nas</h3>
+                <form class="kontakt-forma" id="kontaktForma">
+                    <input type="text" id="imeInput" placeholder="Ime i prezime" required>
+                    <input type="email" id="emailInput" placeholder="Email adresa" required>
+                    <textarea id="porukaInput" rows="4" placeholder="Vaša poruka..." required></textarea>
+                    <button type="submit">Pošalji</button>
+                    <p id="porukaGreska"></p>
+                </form>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 poLeti. Sva prava zadržana.</p>
+    </footer>
+
+    <script src="./js/pocetna.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,494 @@
+* {
+    box-sizing: border-box;
+}
+
+body, html {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #d8d8d8;
+    overflow-x: hidden;
+}
+
+.no-select {
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+body {
+    font-family: "Lexend", sans-serif;
+}
+
+.header {
+    background-color: #ffffff;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo {
+    height: 36px;
+    display: block;
+}
+
+.kompanija {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kompanijaIme {
+    color: #012A4A;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #012A4A;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+nav a:hover,
+nav a.aktivni-link {
+    color: #004a83;
+}
+
+.hamburger-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    color: #012A4A;
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 4px 8px;
+}
+
+#hero h1 {
+    margin-bottom: 0px;
+    font-size: 2.6rem;
+}
+
+#hero h3 {
+    margin-top: 5px;
+    font-size: 1.6rem;
+}
+
+#hero a {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    text-decoration: none;
+    color: #ffffff;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #012A4A;
+    border-radius: 10px;
+    transition: background-color 0.25s ease;
+}
+
+#hero a:hover {
+    color: #ffffff;
+    background-color: #004a83;
+}
+
+#hero a:visited {
+    color: #ffffff;
+}
+
+.uvod {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 2% 3% 5%;
+    color: #012A4A;
+}
+
+img.globus {
+    width: 500px;
+    height: auto;
+    margin-right: -30px;
+}
+
+.onama {
+    margin: 0 auto;
+    margin-left: 37px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 48px 20px;
+    color: #012A4A;
+}
+
+.naslov-red {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.onama h1 {
+    margin: 0;
+    font-size: 2.6rem;
+}
+
+.linija {
+    flex: 1;
+}
+
+.linija hr {
+    margin: 0;
+    border: none;
+    border-top: 2px solid #012A4A;
+    width: 100%;
+}
+
+.onama p {
+    align-self: center;
+    margin: 0;
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #012A4A;
+}
+
+.servisi {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 48px 0 24px 0;
+    color: #012A4A;
+}
+
+.servisi .naslov-red {
+    margin-left: 37px;
+    padding: 0 20px;
+    width: auto;
+}
+
+.servisi h1 {
+    margin: 0;
+    font-size: 2.6rem;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    margin: 0;
+    overflow: hidden;
+    background-color: #012A4A;
+}
+
+.carousel-traka {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transform: translateX(0%);
+    transition: transform 0.55s ease-in-out;
+}
+
+.slajd {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    text-decoration: none;
+}
+
+.slajd img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slajd::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(1, 42, 74, 0.35);
+    transition: background-color 0.25s ease;
+    pointer-events: none;
+}
+
+.slajd:hover::after {
+    background-color: rgba(1, 42, 74, 0.58);
+}
+
+.slajd-naslov {
+    position: absolute;
+    bottom: 36px;
+    left: 44px;
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 3px 14px rgba(0, 0, 0, 0.65);
+    z-index: 2;
+}
+
+.strelica {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(1, 42, 74, 0.72);
+    color: #ffffff;
+    border: none;
+    font-size: 1.8rem;
+    padding: 12px 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.25s ease;
+    z-index: 2;
+}
+
+.strelica:hover {
+    background-color: #004a83;
+}
+
+.strelica.levo {
+    left: 20px;
+}
+
+.strelica.desno {
+    right: 20px;
+}
+
+.tackice {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 2;
+}
+
+.tackica {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.45);
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.tackica.aktivna {
+    background-color: #ffffff;
+    transform: scale(1.15);
+}
+
+.footer {
+    background-color: #012A4A;
+    color: #ffffff;
+    padding: 52px 24px 20px 24px;
+    margin-top: 48px;
+}
+
+.footer-sadrzaj {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 48px;
+}
+
+.footer-levo h2 {
+    margin: 0 0 16px 0;
+    font-size: 2rem;
+}
+
+.mreze {
+    display: flex;
+    gap: 18px;
+}
+
+.mreze a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.mreze a:hover {
+    color: #a9d6e5;
+    transform: translateY(-2px);
+}
+
+.footer-desno {
+    width: 100%;
+    max-width: 440px;
+}
+
+.footer-desno h3 {
+    margin: 0 0 14px 0;
+    font-size: 1.3rem;
+}
+
+.kontakt-forma {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.kontakt-forma input,
+.kontakt-forma textarea {
+    font-family: "Lexend", sans-serif;
+    padding: 12px 14px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #012A4A;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.kontakt-forma textarea {
+    resize: none;
+}
+
+.kontakt-forma input:focus,
+.kontakt-forma textarea:focus {
+    border-color: #a9d6e5;
+}
+
+.kontakt-forma button {
+    font-family: "Lexend", sans-serif;
+    width: fit-content;
+    padding: 12px 26px;
+    background-color: #004a83;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.kontakt-forma button:hover {
+    background-color: #0169b8;
+}
+
+#porukaGreska {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #a9d6e5;
+}
+
+.copyright {
+    max-width: 1100px;
+    text-align: center;
+    margin: 40px auto 0 auto;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+    color: #d8d8d8;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 16px;
+    }
+
+    .hamburger-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        padding-top: 10px;
+        border-top: 1px solid #d8d8d8;
+    }
+
+    .uvod {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 16px;
+        gap: 20px;
+    }
+
+    img.globus {
+        display: none;
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero h3 {
+        font-size: 1.15rem;
+    }
+
+    .onama,
+    .servisi .naslov-red {
+        margin-left: 0;
+    }
+
+    .onama h1,
+    .servisi h1,
+    .naslov-red h1 {
+        font-size: 1.85rem;
+    }
+
+    .carousel {
+        height: 300px;
+    }
+
+    .slajd-naslov {
+        font-size: 1.55rem;
+        left: 20px;
+        bottom: 48px;
+    }
+
+    .strelica {
+        font-size: 1.3rem;
+        padding: 8px 12px;
+    }
+
+    .footer-sadrzaj {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .footer-desno {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    #hero a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .carousel {
+        height: 240px;
+    }
+
+    .kontakt-forma button {
+        width: 100%;
+    }
+}
