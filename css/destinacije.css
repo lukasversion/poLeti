@@ -66,6 +66,11 @@ nav a.aktivni-link {
     color: #004a83;
 }
 
+.kompanijaIme a{
+    color: #012A4A;
+    text-decoration: none;
+}
+
 .hamburger-btn {
     display: none;
     background: transparent;
